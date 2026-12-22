@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fractura: Plutón</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<canvas id="view"></canvas>
+<div id="error" hidden></div>
+
+<div id="menu" class="screen">
+  <h1>FRACTURA<span>PLUTÓN</span></h1>
+  <label class="btn">Cargar mi MP3<input id="file" type="file" accept="audio/*,.mp3"></label>
+  <p id="fileName">Carga un MP3 para iniciar con música</p>
+  <div class="row">
+    <button id="start" class="btn primary">Start</button>
+    <button id="silent" class="btn ghost">Probar sin música</button>
+  </div>
+  <ul>
+    <li><b>Mouse</b> apuntar</li><li><b>Clic der. / Espacio</b> ráfagas</li><li><b>C / Tab</b> cámara</li>
+    <li><b>V</b> seguro (0:37)</li><li><b>Clic izq. / rueda</b> potencia</li><li><b>Q</b> calidad · <b>F</b> fps · <b>P</b> pausa · <b>M</b> efectos</li>
+  </ul>
+</div>
+
+<div id="ui" hidden>
+  <div id="cross" hidden></div>
+  <button id="visorBtn" hidden></button>
+</div>
+<div id="hint"></div>
+<div id="fps" hidden></div>
+
+<div id="end" class="screen" hidden>
+  <h1>PROYECTADA<span>PLUTÓN</span></h1>
+  <button id="again" class="btn primary">Reiniciar</button>
+</div>
+
+<script src="js/math.js"></script>
+<script src="js/gl.js"></script>
+<script src="js/shaders/common.js"></script>
+<script src="js/shaders/surface.js"></script>
+<script src="js/shaders/planet.js"></script>
+<script src="js/shaders/sky.js"></script>
+<script src="js/shaders/fx.js"></script>
+<script src="js/shaders/post.js"></script>
+<script src="js/geometry.js"></script>
+<script src="js/world.js"></script>
+<script src="js/actors.js"></script>
+<script src="js/fx.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/renderer.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
